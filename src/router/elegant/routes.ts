@@ -314,6 +314,15 @@ export const generatedRoutes: GeneratedRoute[] = [
     ]
   },
   {
+    name: 'mapview',
+    path: '/mapview',
+    component: 'layout.base$view.mapview',
+    meta: {
+      title: 'mapview',
+      i18nKey: 'route.mapview'
+    }
+  },
+  {
     name: 'multi-menu',
     path: '/multi-menu',
     component: 'layout.base',
